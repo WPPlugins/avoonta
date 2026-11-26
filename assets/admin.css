@@ -1,0 +1,27 @@
+/* Settings > Avoonta */
+.avoonta-wrap .avoonta-lede { font-size: 14px; max-width: 760px; }
+.avoonta-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 4px 20px 12px; margin: 16px 0; max-width: 960px; }
+.avoonta-radio { display: block; margin: 6px 0; }
+.avoonta-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.avoonta-actions form { margin: 0; }
+.avoonta-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; line-height: 1.6; background: #f0f0f1; color: #50575e; vertical-align: middle; }
+.avoonta-badge-live { background: #edfaef; color: #00611f; }
+.avoonta-badge-test { background: #fcf9e8; color: #6b4a00; }
+.avoonta-badge-error { background: #fcf0f1; color: #8a2424; }
+.avoonta-error { color: #b32d2e; }
+.avoonta-muted { color: #646970; margin-left: 6px; }
+.avoonta-copy-row { display: flex; gap: 8px; align-items: flex-start; }
+.avoonta-copy-row textarea { flex: 1; }
+.avoonta-integration-title { margin-top: 28px; }
+.avoonta-form { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; margin: 0 0 8px; max-width: 960px; }
+.avoonta-form > summary { cursor: pointer; padding: 12px 16px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.avoonta-form > form { padding: 0 16px 16px; }
+.avoonta-form-title { font-weight: 600; }
+.avoonta-log td { vertical-align: top; }
+.avoonta-status-sent { color: #00611f; font-weight: 600; }
+.avoonta-status-failed { color: #b32d2e; font-weight: 600; }
+.avoonta-status-skipped { color: #646970; }
+.avoonta-status-retrying { color: #6b4a00; }
+@media screen and (max-width: 782px) {
+	.avoonta-copy-row { flex-direction: column; }
+}
